@@ -12,6 +12,8 @@ fn main() {
  * The below function does not work because of how ownership works.
  * String is heap-allocated and because of this a copy is not created
  * instead its just a pointer pointing to the same memory (first_string)
+ * Acc to the concept of ownership, only one owner of one memory
+ * right now, both variables point at that memory
  */
 
 // fn ownership_string() {
